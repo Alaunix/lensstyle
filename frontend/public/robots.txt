@@ -1,0 +1,6 @@
+# LENS&STYLE: публичная главная страница доступна для сканирования.
+User-agent: *
+Disallow:
+
+# Замените example.com на реальный домен после публикации.
+Sitemap: https://example.com/sitemap.xml
